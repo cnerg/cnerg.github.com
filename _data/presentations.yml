@@ -8,8 +8,24 @@
 
 - date: "2022-10-04"
   venue: Gateway for Accelerated Innovation in Nuclear (GAIN)
-  venue_url: https://gain.inl.gov/SitePages/Home.aspx
+  venue_url: https://gain.inl.gov/
   title: "Investigating Benefits and Challenges of Converting Coal Power Plants to Nuclear Power Plants"
-  url: https://gain.inl.gov/SitePages/Coal2Nuclear.aspx
+  url: https://gain.inl.gov/content/uploads/55/2023/02/2022.10.04_C2N_webinar_R7.pdf
   person: Katie Biegel
   person_dir: keb
+
+- date: "2026-10-23"
+  venue: Columbia University, APAM Plasma/Fusion Colloquium
+  venue_url: https://www.apam.columbia.edu/physics-math/academics/seminars/apam-plasma-physics-columbia-fusion-center-colloquium
+  title: "Machine-Driven Optimization of Stellarator Blankets"
+  url: https://docs.google.com/presentation/d/1bz-wAaqc5Yae7BrpRpzcczz1n_j-WSesTDRuZNk4NbQ/edit?slide=id.g1cbc701fca_0_128#slide=id.g1cbc701fca_0_128
+  person: Paul Wilson
+  person_dir: pphw
+
+- date: "2026-05-21"
+  venue: Oregon State University, Nuclear Engineering Seminar
+  venue_url: https://ne.oregonstate.edu/
+  title: "Agent-based Approaches for Off-Normal Modeling of Fuel Cycles: Disruptions and Diversions"
+  url: https://docs.google.com/presentation/d/e/2PACX-1vT0u8xFrqtpceMZWcXaQ0sWgrhv9aJtXXSiYoz7_2q9UCHOck3Ok_hgtfHpP0MZ0mI5kzM4VYvO1ZV1/pub?start=false&loop=false&delayms=60000
+  person: Paul Wilson
+  person_dir: pphw
